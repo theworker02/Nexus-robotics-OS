@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/theworker02/Nexus-robotics-OS/releases/tag/v4.2.0-rc.2"><img src="https://img.shields.io/badge/release-4.2.0--rc.1-2878e8?style=for-the-badge" alt="Release 4.2.0 RC.1" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-proprietary-0B1F33)
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0B1F33)
 - [Why Nexus](#why-nexus)
 - [What ships in 4.2](#what-ships-in-42)
 - [Quick start](#quick-start)
@@ -365,14 +365,14 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CON
 
 If you use Nexus in research, cite the version described in [CITATION.cff](CITATION.cff). Development can be supported through [GitHub Sponsors](https://github.com/sponsors/theworker02); see [FUNDING.md](FUNDING.md).
 
-Nexus Robotics OS is licensed under [Apache-2.0](LICENSE).
+Nexus Robotics OS is licensed under [MIT](LICENSE).
 
 
 ---
 
 ## License & acquisition
 
-This project is **proprietary**. Production use, redistribution, and commercial deployment require a written commercial license or completed acquisition. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
+The MIT License permits production use, redistribution and commercial deployment. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
 
 ## Acquisition diligence
 
